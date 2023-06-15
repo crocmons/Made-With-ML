@@ -41,7 +41,6 @@ node_modules
 **/.DS_Store
 
 # VSCode
-.vscode/
 .idea
 
 # Byte-compiled / optimized / DLL files
@@ -124,7 +123,6 @@ celerybeat-schedule
 celerybeat.pid
 
 # Environment
-.env
 .venv
 env/
 venv/
@@ -138,3 +136,4 @@ venv.bak/
 
 # DVC
 .dvc/
+config.bat
